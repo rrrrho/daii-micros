@@ -1,0 +1,26 @@
+# Environment Configurations
+.env
+*.env
+order-service/.env
+inventory-service/.env
+
+# Python artifacts & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+order-service/.venv/
+
+# Java target and build folders
+target/
+*.class
+inventory-service/target/
+.mvn/
+.gradle/
+build/
+
+# Local Maven directory
+apache-maven-3.9.6/
